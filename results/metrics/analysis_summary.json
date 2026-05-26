@@ -1,0 +1,28 @@
+{
+  "dataset": "Cuprite",
+  "image_shape": [
+    512,
+    614,
+    224
+  ],
+  "valid_pixels": 314368,
+  "pca_components": 10,
+  "pca_explained_variance_ratio": [
+    0.7991456389427185,
+    0.09273704141378403,
+    0.04779842495918274,
+    0.01283259317278862,
+    0.00833093747496605,
+    0.005480487365275621,
+    0.004853632766753435,
+    0.004671001341193914,
+    0.004284748341888189,
+    0.0030833242926746607
+  ],
+  "pca_cumulative_explained_variance": 0.9832178354263306,
+  "kmeans_clusters": 8,
+  "sample_size": 50000,
+  "random_state": 42,
+  "dominant_cluster": 0,
+  "spectral_angle_target_cluster": 1
+}
